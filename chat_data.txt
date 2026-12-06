@@ -1,0 +1,2250 @@
+User: what is an interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: explain artificial intelligence
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: explain computer network
+Bot: A network connects computers so they can share data.
+
+User: define ai
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: what is a queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: explain compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: explain api
+Bot: An API lets one program talk to another program.
+
+User: what is a list
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: explain list in python
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: define function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: define interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: explain sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: hi
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: what is gpt
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: define sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: define variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: define api
+Bot: An API lets one program talk to another program.
+
+User: thank you so much
+Bot: You are welcome! Happy to help.
+
+User: define algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: what is a variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: define html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: what is ai
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: what is a stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: what is the cloud
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: define git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: explain machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: good morning
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: define object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: explain git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: define database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: what is a compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: what is debugging
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: what is a dictionary
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: how does chatgpt work
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: define machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: define network
+Bot: A network connects computers so they can share data.
+
+User: explain html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: define sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: define http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: what is a bug
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: what is an algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: define os
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: explain database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: thanks
+Bot: You are welcome! Happy to help.
+
+User: define process
+Bot: A process is a program that is running.
+
+User: explain binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: explain class
+Bot: A class is a blueprint for creating objects.
+
+User: explain chatgpt
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: define primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: explain interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: define css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: what is a primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: explain queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: what is a function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: explain http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: hello there
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: thanks a lot
+Bot: You are welcome! Happy to help.
+
+User: help
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: what is an array
+Bot: An array stores items of the same type in continuous memory.
+
+User: what is an object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: hey
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: explain object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: who built you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: what is a neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: define list
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: how do you answer
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: define stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: explain algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: what is machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: what is a linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: explain variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: what is a process
+Bot: A process is a program that is running.
+
+User: see you
+Bot: Goodbye! Keep learning and keep coding.
+
+User: what is your name
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: explain loops
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: what does gpt mean
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: what is an ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: define oop
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: explain cloud computing
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: explain sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: explain deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: what is css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: explain operating system
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: explain ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: what is binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: what is an operating system
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: what is html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: define python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: what is sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: what is deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: explain gpt
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: what is a database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: how can you help me
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: explain stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: explain object oriented programming
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: explain linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: define linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: explain function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: how do you work
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: what are you
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: define ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: thank you
+Bot: You are welcome! Happy to help.
+
+User: explain debugging
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: explain recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: what is sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: how are you
+Bot: I am doing great, thank you! How can I help you today?
+
+User: define cloud computing
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: what is a loop
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: define queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: define dictionary
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: define neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: what is oop
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: who made you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: what is a class
+Bot: A class is a blueprint for creating objects.
+
+User: introduce yourself
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: who created you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: explain css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: what is git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: tell me about python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: bye
+Bot: Goodbye! Keep learning and keep coding.
+
+User: what is chatgpt
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: explain dictionary in python
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: what is inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: define binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: goodbye
+Bot: Goodbye! Keep learning and keep coding.
+
+User: explain process
+Bot: A process is a program that is running.
+
+User: explain primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: hello
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: define array
+Bot: An array stores items of the same type in continuous memory.
+
+User: what is http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: define inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: define deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: define class
+Bot: A class is a blueprint for creating objects.
+
+User: how were you trained
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: what is an api
+Bot: An API lets one program talk to another program.
+
+User: define recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: explain inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: what can you do
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: how is it going
+Bot: I am doing great, thank you! How can I help you today?
+
+User: who are you
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: what is a network
+Bot: A network connects computers so they can share data.
+
+User: see you later
+Bot: Goodbye! Keep learning and keep coding.
+
+User: explain neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: what is python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: define loop
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: what is recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: define compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: explain array
+Bot: An array stores items of the same type in continuous memory.
+
+User: how are you doing
+Bot: I am doing great, thank you! How can I help you today?
+
+User: explain python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: what is git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: what is your name
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: what is a function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: what can you do
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: explain html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: what is a process
+Bot: A process is a program that is running.
+
+User: define sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: what is inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: what is a dictionary
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: define algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: what is a variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: what is an algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: what is the cloud
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: define list
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: explain array
+Bot: An array stores items of the same type in continuous memory.
+
+User: what is gpt
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: explain compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: what is a loop
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: explain css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: define inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: define git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: define html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: explain artificial intelligence
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: thank you
+Bot: You are welcome! Happy to help.
+
+User: what is a neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: hello there
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: hello
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: explain primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: define queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: define loop
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: how are you doing
+Bot: I am doing great, thank you! How can I help you today?
+
+User: thank you so much
+Bot: You are welcome! Happy to help.
+
+User: explain sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: explain queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: explain loops
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: explain sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: define machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: define http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: what is an array
+Bot: An array stores items of the same type in continuous memory.
+
+User: what is deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: define process
+Bot: A process is a program that is running.
+
+User: define dictionary
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: what are you
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: define primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: define deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: explain interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: who are you
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: what is a network
+Bot: A network connects computers so they can share data.
+
+User: define ai
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: explain class
+Bot: A class is a blueprint for creating objects.
+
+User: explain deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: what is an object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: how are you
+Bot: I am doing great, thank you! How can I help you today?
+
+User: what is a stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: who created you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: what is an api
+Bot: An API lets one program talk to another program.
+
+User: explain gpt
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: explain api
+Bot: An API lets one program talk to another program.
+
+User: hi
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: good morning
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: explain debugging
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: explain recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: explain neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: define ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: what is oop
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: what is a class
+Bot: A class is a blueprint for creating objects.
+
+User: bye
+Bot: Goodbye! Keep learning and keep coding.
+
+User: what is chatgpt
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: define network
+Bot: A network connects computers so they can share data.
+
+User: what is a compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: how do you answer
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: define cloud computing
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: explain database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: how were you trained
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: what is html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: what is css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: what is a list
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: define function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: explain inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: define python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: explain object oriented programming
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: define database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: define neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: what does gpt mean
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: explain computer network
+Bot: A network connects computers so they can share data.
+
+User: thanks
+Bot: You are welcome! Happy to help.
+
+User: tell me about python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: define class
+Bot: A class is a blueprint for creating objects.
+
+User: what is debugging
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: define variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: help
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: define stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: thanks a lot
+Bot: You are welcome! Happy to help.
+
+User: explain chatgpt
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: explain ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: what is an operating system
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: what is a primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: see you later
+Bot: Goodbye! Keep learning and keep coding.
+
+User: what is a database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: explain machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: what is sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: goodbye
+Bot: Goodbye! Keep learning and keep coding.
+
+User: define linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: what is a linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: what is recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: explain http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: define oop
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: explain python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: how does chatgpt work
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: what is ai
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: explain variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: hey
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: what is binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: introduce yourself
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: define api
+Bot: An API lets one program talk to another program.
+
+User: how do you work
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: what is machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: explain function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: explain list in python
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: what is sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: who built you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: explain stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: define binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: define interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: explain dictionary in python
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: see you
+Bot: Goodbye! Keep learning and keep coding.
+
+User: who made you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: what is python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: define sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: explain object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: explain cloud computing
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: how can you help me
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: explain git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: what is a queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: explain process
+Bot: A process is a program that is running.
+
+User: explain operating system
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: what is an interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: define recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: how is it going
+Bot: I am doing great, thank you! How can I help you today?
+
+User: define os
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: explain linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: what is a bug
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: define css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: define compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: what is an ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: define object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: what is http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: explain binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: define array
+Bot: An array stores items of the same type in continuous memory.
+
+User: explain algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: define compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: see you
+Bot: Goodbye! Keep learning and keep coding.
+
+User: what is a neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: what is machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: explain artificial intelligence
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: what are you
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: define dictionary
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: what is an object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: define loop
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: define class
+Bot: A class is a blueprint for creating objects.
+
+User: explain chatgpt
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: how does chatgpt work
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: what is http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: define oop
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: define variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: define ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: thanks a lot
+Bot: You are welcome! Happy to help.
+
+User: explain neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: how are you
+Bot: I am doing great, thank you! How can I help you today?
+
+User: define http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: define sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: explain api
+Bot: An API lets one program talk to another program.
+
+User: hello there
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: what is an algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: define function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: how do you work
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: good morning
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: explain object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: what is a class
+Bot: A class is a blueprint for creating objects.
+
+User: define array
+Bot: An array stores items of the same type in continuous memory.
+
+User: explain css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: thank you
+Bot: You are welcome! Happy to help.
+
+User: define database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: help
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: explain html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: what is inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: who are you
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: explain algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: explain class
+Bot: A class is a blueprint for creating objects.
+
+User: explain sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: define queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: explain list in python
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: explain function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: what is recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: what does gpt mean
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: explain recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: what is git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: what is a function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: how were you trained
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: what is debugging
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: explain ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: who made you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: what can you do
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: explain inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: goodbye
+Bot: Goodbye! Keep learning and keep coding.
+
+User: explain sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: define linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: who created you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: what is a database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: define primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: explain binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: define html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: explain interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: explain variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: define css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: explain loops
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: define inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: define cloud computing
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: define recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: tell me about python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: explain process
+Bot: A process is a program that is running.
+
+User: define list
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: explain stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: how do you answer
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: what is an operating system
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: what is chatgpt
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: what is sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: what is a compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: explain gpt
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: what is a queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: define machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: explain git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: define interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: what is a dictionary
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: define deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: what is an ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: explain http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: what is oop
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: explain primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: define network
+Bot: A network connects computers so they can share data.
+
+User: see you later
+Bot: Goodbye! Keep learning and keep coding.
+
+User: explain linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: define api
+Bot: An API lets one program talk to another program.
+
+User: what is sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: explain machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: what is your name
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: define algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: what is a primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: explain python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: hi
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: what is an array
+Bot: An array stores items of the same type in continuous memory.
+
+User: define neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: what is ai
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: explain compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: explain deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: hey
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: what is python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: what is binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: define stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: thanks
+Bot: You are welcome! Happy to help.
+
+User: hello
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: explain queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: what is an interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: bye
+Bot: Goodbye! Keep learning and keep coding.
+
+User: explain dictionary in python
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: define os
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: explain computer network
+Bot: A network connects computers so they can share data.
+
+User: what is a stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: what is a variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: define python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: what is a process
+Bot: A process is a program that is running.
+
+User: what is a list
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: what is html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: thank you so much
+Bot: You are welcome! Happy to help.
+
+User: explain database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: introduce yourself
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: who built you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: how are you doing
+Bot: I am doing great, thank you! How can I help you today?
+
+User: what is a linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: explain debugging
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: how can you help me
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: what is a loop
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: what is a network
+Bot: A network connects computers so they can share data.
+
+User: define git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: explain cloud computing
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: what is a bug
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: define process
+Bot: A process is a program that is running.
+
+User: explain operating system
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: define sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: define binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: what is the cloud
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: define object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: explain object oriented programming
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: what is gpt
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: how is it going
+Bot: I am doing great, thank you! How can I help you today?
+
+User: explain array
+Bot: An array stores items of the same type in continuous memory.
+
+User: what is an api
+Bot: An API lets one program talk to another program.
+
+User: what is css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: define ai
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: what is deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: define machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: explain stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: what is an algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: explain dictionary in python
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: explain object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: explain cloud computing
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: define cloud computing
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: explain queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: explain html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: what is deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: explain variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: what is chatgpt
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: explain compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: how does chatgpt work
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: define os
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: define primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: explain computer network
+Bot: A network connects computers so they can share data.
+
+User: define object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: what is machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: hi
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: what is a list
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: what is a linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: what is html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: what is inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: explain recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: thank you
+Bot: You are welcome! Happy to help.
+
+User: define git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: define binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: define stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: define sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: explain binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: hello
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: explain interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: what is css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: what is an api
+Bot: An API lets one program talk to another program.
+
+User: what is binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: what is a neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: see you
+Bot: Goodbye! Keep learning and keep coding.
+
+User: define ai
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: what is http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: thanks
+Bot: You are welcome! Happy to help.
+
+User: define http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: what is a network
+Bot: A network connects computers so they can share data.
+
+User: goodbye
+Bot: Goodbye! Keep learning and keep coding.
+
+User: explain api
+Bot: An API lets one program talk to another program.
+
+User: explain git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: explain http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: tell me about python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: what is the cloud
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: how are you
+Bot: I am doing great, thank you! How can I help you today?
+
+User: explain deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: explain primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: explain chatgpt
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: what is a function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: define interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: explain ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: explain css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: hey
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: define python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: what is recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: define html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: what is a class
+Bot: A class is a blueprint for creating objects.
+
+User: how are you doing
+Bot: I am doing great, thank you! How can I help you today?
+
+User: explain python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: explain linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: good morning
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: who are you
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: what is a variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: define neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: explain object oriented programming
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: what is a dictionary
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: thank you so much
+Bot: You are welcome! Happy to help.
+
+User: how were you trained
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: explain inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: what is python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: thanks a lot
+Bot: You are welcome! Happy to help.
+
+User: explain process
+Bot: A process is a program that is running.
+
+User: explain algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: explain array
+Bot: An array stores items of the same type in continuous memory.
+
+User: explain list in python
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: what can you do
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: explain sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: define css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: explain class
+Bot: A class is a blueprint for creating objects.
+
+User: define ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: explain debugging
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: bye
+Bot: Goodbye! Keep learning and keep coding.
+
+User: what is a queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: explain function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: what is your name
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: define loop
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: what is a loop
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: what is git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: how do you work
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: what is an ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: define algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: explain machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: define api
+Bot: An API lets one program talk to another program.
+
+User: what is oop
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: define recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: define inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: define compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: who built you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: see you later
+Bot: Goodbye! Keep learning and keep coding.
+
+User: what are you
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: define database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: define function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: how do you answer
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: define sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: define variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: explain loops
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: what is a compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: how is it going
+Bot: I am doing great, thank you! How can I help you today?
+
+User: define queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: what is an array
+Bot: An array stores items of the same type in continuous memory.
+
+User: what is sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: what does gpt mean
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: explain sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: what is sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: define oop
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: explain artificial intelligence
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: introduce yourself
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: what is an operating system
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: hello there
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: help
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: explain database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: what is an interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: define array
+Bot: An array stores items of the same type in continuous memory.
+
+User: what is an object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: define process
+Bot: A process is a program that is running.
+
+User: explain operating system
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: how can you help me
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: what is gpt
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: what is a bug
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: explain neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: define list
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: define deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: what is ai
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: what is debugging
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: define dictionary
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: who created you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: what is a database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: explain gpt
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: define network
+Bot: A network connects computers so they can share data.
+
+User: what is a stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: who made you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: define linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: what is a process
+Bot: A process is a program that is running.
+
+User: define class
+Bot: A class is a blueprint for creating objects.
+
+User: what is a primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: hello
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: thank you so much
+Bot: You are welcome! Happy to help.
+
+User: thank you
+Bot: You are welcome! Happy to help.
+
+User: define oop
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: what is sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: what is a process
+Bot: A process is a program that is running.
+
+User: explain neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: how do you answer
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: how does chatgpt work
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: what is a neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: define python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: see you
+Bot: Goodbye! Keep learning and keep coding.
+
+User: bye
+Bot: Goodbye! Keep learning and keep coding.
+
+User: define sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: what is a queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: explain interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: define compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: who built you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: define process
+Bot: A process is a program that is running.
+
+User: explain array
+Bot: An array stores items of the same type in continuous memory.
+
+User: explain http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: define network
+Bot: A network connects computers so they can share data.
+
+User: what is a primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: define css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: what is chatgpt
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: hey
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: what is a stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: define inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: explain api
+Bot: An API lets one program talk to another program.
+
+User: what is a variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: what is machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: define class
+Bot: A class is a blueprint for creating objects.
+
+User: explain process
+Bot: A process is a program that is running.
+
+User: define linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: define recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: what is deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: what is http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: explain compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: define primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: define ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: what is ai
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: explain class
+Bot: A class is a blueprint for creating objects.
+
+User: explain object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: explain linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: define os
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: what is html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: what are you
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: explain database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: tell me about python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: explain stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: explain binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: explain cloud computing
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: explain list in python
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: define queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: define variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: how do you work
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: what is debugging
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: explain recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: explain css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: good morning
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: how can you help me
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: explain operating system
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: define sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: what is an operating system
+Bot: An operating system manages the hardware and runs programs, like Windows or Linux.
+
+User: define http
+Bot: HTTP is the protocol web browsers use to talk to web servers.
+
+User: see you later
+Bot: Goodbye! Keep learning and keep coding.
+
+User: what is css
+Bot: CSS is used to style web pages with colours, fonts and layouts.
+
+User: define cloud computing
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: what is inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: what can you do
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: define object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: define interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: explain variable
+Bot: A variable is a name that stores a value, like age = 18.
+
+User: what is git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: how were you trained
+Bot: I read example conversations and learned to predict the next letter, one at a time.
+
+User: thanks a lot
+Bot: You are welcome! Happy to help.
+
+User: explain deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: what is gpt
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: define algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: explain computer network
+Bot: A network connects computers so they can share data.
+
+User: what does gpt mean
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: what is a linked list
+Bot: A linked list is a chain of nodes where each node points to the next one.
+
+User: explain primary key
+Bot: A primary key is a column that uniquely identifies each row in a table.
+
+User: goodbye
+Bot: Goodbye! Keep learning and keep coding.
+
+User: define database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: explain dictionary in python
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: hello there
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: explain ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: what is an api
+Bot: An API lets one program talk to another program.
+
+User: what is a loop
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: how are you doing
+Bot: I am doing great, thank you! How can I help you today?
+
+User: define stack
+Bot: A stack is last in first out. Think of a pile of plates.
+
+User: explain algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: explain sorting
+Bot: Sorting arranges items in order, for example bubble sort or merge sort.
+
+User: what is an ip address
+Bot: An IP address is a unique number that identifies a device on a network.
+
+User: define neural network
+Bot: A neural network is a model made of layers of connected numbers that learn from data.
+
+User: what is a compiler
+Bot: A compiler translates the whole program into machine code before it runs.
+
+User: explain loops
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: explain machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: what is an object
+Bot: An object is an instance of a class, with its own data and methods.
+
+User: explain git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: define machine learning
+Bot: Machine learning lets computers learn patterns from data instead of fixed rules.
+
+User: define dictionary
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: what is the cloud
+Bot: Cloud computing means using servers on the internet instead of your own computer.
+
+User: define list
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: define api
+Bot: An API lets one program talk to another program.
+
+User: what is an algorithm
+Bot: An algorithm is a step by step method to solve a problem.
+
+User: what is your name
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: what is python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: what is oop
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: what is an interpreter
+Bot: An interpreter runs the program line by line. Python uses an interpreter.
+
+User: who made you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
+User: define function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: define git
+Bot: Git is a tool that tracks changes in your code and lets teams work together.
+
+User: explain queue
+Bot: A queue is first in first out. Think of a line at a ticket counter.
+
+User: explain artificial intelligence
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: define array
+Bot: An array stores items of the same type in continuous memory.
+
+User: what is a database
+Bot: A database stores data in an organised way so it is easy to search and update.
+
+User: what is a network
+Bot: A network connects computers so they can share data.
+
+User: explain chatgpt
+Bot: ChatGPT is a very large GPT model trained on huge amounts of text to chat with people.
+
+User: what is a function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: explain html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: define binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: define loop
+Bot: A loop repeats a block of code. Python has for loops and while loops.
+
+User: define deadlock
+Bot: Deadlock is when processes wait for each other forever and none can continue.
+
+User: explain function
+Bot: A function is a reusable block of code. In Python we create it with def.
+
+User: how are you
+Bot: I am doing great, thank you! How can I help you today?
+
+User: what is recursion
+Bot: Recursion is when a function calls itself to solve a smaller part of the problem.
+
+User: define ai
+Bot: AI means artificial intelligence: computers doing tasks that need human-like thinking.
+
+User: what is binary search
+Bot: Binary search finds an item in a sorted list by halving the search area each step.
+
+User: what is a list
+Bot: A list stores many values in order, like marks = [80, 90, 75].
+
+User: explain sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: explain debugging
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: explain object oriented programming
+Bot: OOP means object oriented programming. It organises code into classes and objects.
+
+User: define html
+Bot: HTML is the language used to build the structure of web pages.
+
+User: explain inheritance
+Bot: Inheritance lets a class reuse the code of another class.
+
+User: hi
+Bot: Hello! I am MiniGPT. Ask me anything about computer science.
+
+User: how is it going
+Bot: I am doing great, thank you! How can I help you today?
+
+User: explain gpt
+Bot: GPT means generative pre-trained transformer. It predicts the next piece of text.
+
+User: what is a class
+Bot: A class is a blueprint for creating objects.
+
+User: help
+Bot: I can answer simple questions about programming, data structures, networks and AI.
+
+User: what is a bug
+Bot: A bug is a mistake in code. Debugging means finding and fixing bugs.
+
+User: what is a dictionary
+Bot: A dictionary stores key and value pairs, like {'name': 'Anu', 'age': 18}.
+
+User: explain python
+Bot: Python is an easy programming language used for web apps, data and AI.
+
+User: who are you
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: what is sql
+Bot: SQL is a language used to create, read, update and delete data in a database.
+
+User: introduce yourself
+Bot: I am MiniGPT, a small chatbot built from scratch by CSE students.
+
+User: thanks
+Bot: You are welcome! Happy to help.
+
+User: what is an array
+Bot: An array stores items of the same type in continuous memory.
+
+User: who created you
+Bot: I was built and trained from scratch by students of Kaimanam Polytechnic College.
+
